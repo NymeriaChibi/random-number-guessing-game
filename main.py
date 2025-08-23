@@ -10,3 +10,6 @@ def check_guess(guess, secret_number):
         return 'Too high! :c'
     else:
         return 'Correct uwu'
+
+def play_game():
+
