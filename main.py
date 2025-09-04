@@ -16,11 +16,11 @@ def check_guess(guess, secret_number):
 def play_game():
     secret_number= generate_number()
     print(f'welcome to the: guess the number game')
-    print(f'guess the number between {RANDOM_RANGE[0]} and {RANDOM_RANGE[1]}')
+    print(f'guess the number between {min} and {max}')
 
     while True:
         print('pick a number or "q" to exit')
-        user= input('number')
+        user= input('Number: ')
 
         if user == 'q':
             break
@@ -29,8 +29,8 @@ def play_game():
         
         guess= int(user)
 
-        if not (RANDOM_RANGE[0] <=guess <= RANDOM_RANGE[1]):
-            print(f'Please pick a number between{RANDOM_RANGE[0]} and {RANDOM_RANGE[1]}')
+        if not (min <=guess <= max):
+            print(f'Please pick a number between{min} and {max}')
 
         result= check_guess(guess, secret_number)
         print(result)
