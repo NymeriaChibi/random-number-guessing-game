@@ -23,7 +23,8 @@ def play_game():
         user= input('Number: ')
 
         if user == 'q':
-            break
+            print('Exiting game. Buh-bye!')
+            return
         if not user.isdigit():
             print('this is not a valid number. Try again')
         
